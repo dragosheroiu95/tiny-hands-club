@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Tiny Hands Club</title>
+<meta name="description" content="How to use Tiny Hands Club: the shelves, the two ways to play, the grown-ups screen, Your voice, and how to contact us.">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  @font-face { font-family: "Andika"; font-weight: 400; font-display: swap; src: url(fonts/andika-400-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB; }
+  @font-face { font-family: "Andika"; font-weight: 400; font-display: swap; src: url(fonts/andika-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+  @font-face { font-family: "Andika"; font-weight: 700; font-display: swap; src: url(fonts/andika-700-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB; }
+  @font-face { font-family: "Andika"; font-weight: 700; font-display: swap; src: url(fonts/andika-700-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+  :root { --linen: #fbf7ef; --wood-light: #f6dfae; --wood: #eec98a; --wood-deep: #cf9a55; --clay: #ef6f4d; --clay-deep: #b53d22;
+          --gold: #f5cd3c; --sage: #a9dfcf; --moss: #1f8a76; --ink: #2e3b4e; --ink-soft: #4a5668; --cotton: #fff; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--linen); color: var(--ink); font: 400 1.125rem/1.6 "Andika", system-ui, sans-serif; }
+  a { color: var(--clay-deep); text-underline-offset: 3px; }
+  a:hover { color: var(--ink); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--cotton); padding: .5rem 1rem; }
+  .skip:focus { left: 1rem; top: 1rem; }
+  header, main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+  nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.25rem; padding-top: 1rem; font-weight: 700; }
+  nav a { color: var(--ink); text-decoration: none; padding: .25rem 0; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--clay-deep); text-decoration: underline; }
+  .hero { text-align: center; padding: 1.5rem 0 1rem; }
+  .hero img { width: min(14rem, 60vw); height: auto; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.1; margin: .5rem 0 .25rem; }
+  .lead { font-size: 1.3rem; color: var(--ink-soft); margin: 0 auto; max-width: 34rem; }
+  h2 { font-size: 1.6rem; margin: 2.5rem 0 .5rem; }
+  p { margin: .6rem 0; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 2rem 0 1rem; padding: 0; list-style: none; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 1.25rem; box-shadow: 0 6px 0 var(--wood), 0 0 0 1px var(--wood); background: var(--cotton); }
+  .shots figcaption { text-align: center; font-size: 1rem; color: var(--ink-soft); margin-top: .9rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin: 1rem 0; padding: 0; list-style: none; }
+  .cards li { background: var(--cotton); border-radius: 1rem; padding: 1rem 1.25rem; box-shadow: 0 4px 0 var(--wood-light); }
+  .cards strong { display: block; font-size: 1.15rem; }
+  .note { background: #e4f5ee; border-radius: 1rem; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  footer { margin-top: 3rem; padding: 1.5rem 1.25rem 2rem; border-top: 6px solid var(--wood); background: var(--wood-light); max-width: none; }
+  footer .in { max-width: 60rem; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: 1rem; }
+  @media (max-width: 40rem) {
+    body { font-size: 1.0625rem; }
+    nav { justify-content: center; }
+    .brand { flex-basis: 100%; justify-content: center; margin-right: 0; }
+    .shots { grid-template-columns: 1fr; max-width: 17rem; margin-left: auto; margin-right: auto; }
+  }
+  .doc, header.narrow { max-width: 44rem; }
+  .doc h1 { margin-top: 1.5rem; }
+  .doc h2 { font-size: 1.4rem; margin: 2rem 0 .4rem; }
+  .doc .note h2 { margin-top: 0; }
+  .doc ul, .doc ol { padding-left: 1.4rem; margin: .5rem 0; }
+  .doc li { margin: .35rem 0; }
+  .meta { color: var(--ink-soft); margin-top: 0; }
+  .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.2rem; margin-right: auto; }
+  .brand img { width: 3.2rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="narrow">
+  <nav aria-label="Pages">
+    <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="808" height="414">Tiny Hands Club</a>
+    <a href="index.html">About</a>
+    <a href="support.html" aria-current="page">Help</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <h1>Help</h1>
+  <p class="meta">How Tiny Hands Club works, for the grown-ups who play along.</p>
+
+  <h2 id="start">Getting started</h2>
+  <ol>
+    <li>The first time, "Who is playing?" asks for a child. Type a name (any word works) and choose a picture. You can add up to four children.</li>
+    <li>The first screen shows ten shelves: Sports, Vehicles, Animals, Music, Garden, Space, Drawing, Shapes, Weather and House. Touch one to see its six activities.</li>
+    <li>Touch an activity to play. There are no instructions on screen: the things in each room show what they do when touched.</li>
+    <li>To leave an activity, hold the back button at the top left until it closes. A short tap only shows a hint, so a small hand does not leave by accident. Everywhere else one touch is enough.</li>
+  </ol>
+
+  <h2 id="ways">Two ways to play</h2>
+  <ul>
+    <li><strong>With help</strong> (about under 2 years): one touch is enough, and the thing does the rest by itself.</li>
+    <li><strong>By myself</strong> (about 2 years and up): the hand does the work. The child carries the food to the animal, throws the ball, drives the car, rubs the mist off the window.</li>
+  </ul>
+  <p>Each child keeps their own way to play. Change it on the grown-ups screen.</p>
+
+  <h2 id="grown-ups">The grown-ups screen</h2>
+  <p>Hold the small button at the top right of the first screen until the ring around it closes (about one second). There you can:</p>
+  <ul>
+    <li><strong>How to play:</strong> With help or By myself.</li>
+    <li><strong>Shelves:</strong> choose which shelves this child sees. A few at a time make choosing easier.</li>
+    <li><strong>Play time:</strong> 10, 15, 20 or 30 minutes, or no limit. When the time is over the screen slowly goes to rest. A grown-up holds the moon to wake it.</li>
+    <li><strong>Sound:</strong> how loud the app is. The sound button on the first screen also opens it with a held press.</li>
+    <li><strong>Your voice:</strong> record the name of each thing in your own voice (see below).</li>
+  </ul>
+
+  <h2 id="voice">Your voice</h2>
+  <p>On the grown-ups screen, under "Your voice", touch a picture and say its name, in your own words or your own language. The recording is short (up to 3 seconds). When your child opens that activity, they hear your voice say its name.</p>
+  <ul>
+    <li>Touch the picture again to hear your recording; touch the small × to remove it.</li>
+    <li>Your device asks for microphone permission the first time. If you said no, allow the microphone for Tiny Hands Club in your device's settings, then try again.</li>
+    <li>Recordings stay on this device only. They are never sent anywhere.</li>
+    <li>In the web version, recording works on a web address that starts with https, or when the page is added to the home screen.</li>
+  </ul>
+
+  <h2 id="children">Children</h2>
+  <p>Touch the round button at the top left of the first screen to switch children, or touch the pencil next to a child to change the name or the picture. To remove a child, touch the pencil, then "Remove", then "Remove" again within a few seconds.</p>
+
+  <h2 id="good-to-know">Good to know</h2>
+  <ul>
+    <li><strong>Offline:</strong> the app works without a network, also in Airplane Mode.</li>
+    <li><strong>Upright or sideways:</strong> every activity fits both. A drawing or a game in progress stays when the device is turned.</li>
+    <li><strong>Quiet when away:</strong> the sound stops when the app is not in front.</li>
+    <li><strong>No sound?</strong> Check the sound setting in the app (the sound button on the first screen) and the volume of the device.</li>
+    <li><strong>Language:</strong> the app is in English. There is no text inside the activities, and with "Your voice" the names can be in any language.</li>
+    <li><strong>On a shared tablet:</strong> iPad Guided Access and Android screen pinning keep a child inside the app.</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>No ads, no purchases, no accounts, and no data collected. Names, pictures and voice recordings stay on your device. <a href="privacy.html">Read the privacy policy</a>.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Something not working, or an idea? Write to <a href="mailto:hello@hashsoftware.co">hello@hashsoftware.co</a>. Please tell us the device and what you were doing.</p>
+  <p>Hash Software SRL, Romania</p>
+</main>
+
+<footer>
+  <div class="in">
+    <span>Tiny Hands Club is made by Hash Software SRL, Romania.</span>
+    <span><a href="support.html">Help</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:hello@hashsoftware.co">hello@hashsoftware.co</a></span>
+  </div>
+</footer>
+</body>
+</html>
