@@ -1,0 +1,3 @@
+Andika, by SIL International. Licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Files fetched from Google Fonts (fonts.gstatic.com, family "Andika", version v27) on 2026-12-08.
+The licence allows bundling in an app; the font must not be sold on its own, and this notice stays with the files.
