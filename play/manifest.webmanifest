@@ -1,0 +1,19 @@
+{
+  "name": "Tiny Hands Club",
+  "short_name": "Tiny Hands",
+  "description": "Calm touch activities for very young children: real things, slow movement, soft sounds.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#fbf7ef",
+  "theme_color": "#fbf7ef",
+  "categories": ["kids", "education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
